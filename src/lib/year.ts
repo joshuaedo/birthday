@@ -260,8 +260,21 @@ const years = [
     style: {
       transform:
         'translate(2.724097417717233%, -1.4904258476458148%) rotate(7.279113555347536deg)',
-      zIndex: 21,
+      zIndex: 23,
       left: '53.84818744563472%',
+      top: '56.34916591421853%',
+    },
+  },
+  {
+    src: 'https://res.cloudinary.com/dnw9fplsw/image/upload/v1795773228/birthday.joshuaedo.com/year/jul-2.webp',
+    alt: 'twenty-three',
+    id: 23,
+    hasReview: true,
+    style: {
+      transform:
+        'translate(3.724097417717233%, -1.4904258476458148%) rotate(7.279113555347536deg)',
+      zIndex: 23,
+      left: '36.84818744563472%',
       top: '56.34916591421853%',
     },
   },
