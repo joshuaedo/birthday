@@ -12,7 +12,7 @@ interface Page23Props {}
 
 const Page23 = ({}: Page23Props) => {
   const location = useLocation();
-  const year = getYearFromUrl(location.pathname);\
+  const year = getYearFromUrl(location.pathname);
   const { documentContent } = useYearlyReview(year?.alt);
   const pageName = formatAltText(year?.alt ?? '');
 
